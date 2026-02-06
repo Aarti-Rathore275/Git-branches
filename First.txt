@@ -1,1 +1,2 @@
-h6is is my first file in main branch
+h6is is my first file in main branch6
+This is second line in second branch
